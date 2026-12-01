@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc" xml:space="preserve">
+  <title id="title">kk · GitHub 主页终端与贡献记录</title>
+  <desc id="desc">用终端动画介绍 kk 的 AI 应用、多智能体与 RAG 项目。右侧显示 2026-09-01 至 2026-12-01，累计 398 次贡献。</desc>
+  <style>
+    :root { color-scheme: light; }
+    .window { fill: #f8fafb; stroke: #d8e0e7; stroke-width: 2; }
+    .bar { fill: #f1f4f6; }
+    .divider { stroke: #d8e0e7; stroke-width: 1; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "PingFang SC", "Microsoft YaHei", monospace; }
+    .title { fill: #526273; font-size: 18px; font-weight: 700; }
+    .meta { fill: #9aa7b3; font-size: 12px; letter-spacing: .8px; }
+    .body { fill: #566573; font-size: 16px; }
+    .prompt { fill: #3478c9; font-size: 16px; font-weight: 700; }
+    .ok { fill: #4aa176; font-weight: 700; }
+    .line { opacity: 0; animation: reveal 8s ease-in-out infinite; }
+    .l1 { animation-delay: .15s } .l2 { animation-delay: .48s } .l3 { animation-delay: .81s }
+    .l4 { animation-delay: 1.14s } .l5 { animation-delay: 1.47s } .l6 { animation-delay: 1.80s }
+    .l7 { animation-delay: 2.13s } .l8 { animation-delay: 2.46s }
+    .ready { fill: #3478c9; font-size: 17px; font-weight: 700; opacity: 0; animation: ready 8s ease-in-out infinite; }
+    .cta { fill: #526273; font-size: 14px; letter-spacing: 1.8px; opacity: 0; animation: cta 8s ease-in-out infinite; }
+    .contrib-surface { fill: #f8fafb; stroke: #d8e0e7; stroke-width: 1; }
+    .contrib-meta { fill: #718092; font-size: 11px; }
+    .contrib-heading { fill: #3478c9; font-size: 16px; font-weight: 700; }
+    .contrib-total { fill: #3478c9; font-size: 13px; font-weight: 700; }
+    .contrib-label { fill: #566573; font-size: 12px; }
+    .contrib-month, .contrib-weekday { fill: #627386; font-size: 12px; }
+    @keyframes reveal {
+      0%, 5% { opacity: 0; transform: translateY(5px); }
+      10%, 77% { opacity: 1; transform: translateY(0); }
+      88%, 100% { opacity: 0; transform: translateY(-2px); }
+    }
+    @keyframes ready {
+      0%, 42% { opacity: 0; transform: translateY(5px); }
+      48%, 82% { opacity: 1; transform: translateY(0); }
+      92%, 100% { opacity: 0; }
+    }
+    @keyframes cta {
+      0%, 50% { opacity: 0; }
+      57%, 84% { opacity: 1; }
+      92%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .ready, .cta { animation: none; opacity: 1; transform: none; }
+    }
+  </style>
+
+  <rect class="window" x="1" y="1" width="998" height="518" rx="18"/>
+  <path class="bar" d="M19 2h962a18 18 0 0 1 18 18v31H1V20A18 18 0 0 1 19 2z"/>
+  <line class="divider" x1="1" y1="52" x2="999" y2="52"/>
+  <circle cx="24" cy="27" r="7" fill="#ef6461"/><circle cx="47" cy="27" r="7" fill="#efbd4e"/><circle cx="70" cy="27" r="7" fill="#55b96f"/>
+  <text class="mono meta" x="500" y="31" text-anchor="middle">kk@github — kissie-77 — 100×30</text>
+
+  <text class="mono title line l1" x="54" y="93">kk OS v1.0.0 — Keep Building</text>
+  <text class="mono body line l2" x="54" y="126">[ <tspan class="ok">OK</tspan> ] Load 多智能体内核 multi-agent.core</text>
+  <text class="mono body line l3" x="54" y="157">[ <tspan class="ok">OK</tspan> ] Mount /projects   AI 应用 · RAG</text>
+  <text class="mono body line l4" x="54" y="188">[ <tspan class="ok">OK</tspan> ] Mount /games      Pygame 小游戏</text>
+  <text class="mono body line l5" x="54" y="219">[ <tspan class="ok">OK</tspan> ] Mount /repomesh   多仓协同</text>
+  <text class="mono prompt line l6" x="54" y="267">kk@github ~ % <tspan class="body">whoami</tspan></text>
+  <text class="mono body line l7" x="54" y="298">kk · AI 应用 / 多智能体 / RAG</text>
+  <text class="mono prompt line l8" x="54" y="346">kk@github ~ % <tspan class="body">cat daily-ai-news</tspan></text>
+  <text class="mono ready" x="54" y="389">SYSTEM READY ▌</text>
+  <text class="mono cta" x="500" y="448" text-anchor="middle">每天 10:00 更新 · 每日 AI 事件</text>
+
+  <g id="contributions-panel" role="img" aria-labelledby="contrib-title contrib-desc">
+    <title id="contrib-title">GitHub 贡献记录</title>
+    <desc id="contrib-desc">2026-09-01 至 2026-12-01，累计 398 次贡献。每列一周，周日为第一行。</desc>
+    <rect class="contrib-surface" x="574" y="100" width="374" height="303.57" rx="12"/>
+    <path class="bar" d="M586 100h350a12 12 0 0 1 12 12v16H574v-16a12 12 0 0 1 12-12z"/>
+    <line class="divider" x1="575" y1="129" x2="947" y2="129"/>
+    <circle cx="589" cy="115" r="3" fill="#ef6461"/><circle cx="599" cy="115" r="3" fill="#efbd4e"/><circle cx="609" cy="115" r="3" fill="#55b96f"/>
+    <text class="mono contrib-meta" x="761" y="119" text-anchor="middle">contributions</text>
+    <text class="mono contrib-heading" x="594" y="155">GitHub 贡献记录</text>
+    <text class="mono contrib-total" x="928" y="155" text-anchor="end">累计 398</text>
+    <text class="mono contrib-label" x="594" y="175">2026-09-01 — 2026-12-01</text>
+<text class="mono contrib-month" x="622.21" y="196">9月</text>
+<text class="mono contrib-month" x="710.78" y="196">10月</text>
+<text class="mono contrib-month" x="821.50" y="196">11月</text>
+<text class="mono contrib-month" x="910.07" y="196">12月</text>
+<text class="mono contrib-weekday" x="609.21" y="243.86" text-anchor="end">一</text>
+<text class="mono contrib-weekday" x="609.21" y="288.14" text-anchor="end">三</text>
+<text class="mono contrib-weekday" x="609.21" y="332.43" text-anchor="end">五</text>
+<rect class="contrib-day" x="622.21" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-01"><title>2026-09-01 · 1 次贡献</title></rect>
+<rect class="contrib-day" x="622.21" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-02"><title>2026-09-02 · 5 次贡献</title></rect>
+<rect class="contrib-day" x="622.21" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-03"><title>2026-09-03 · 3 次贡献</title></rect>
+<rect class="contrib-day" x="622.21" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-04"><title>2026-09-04 · 9 次贡献</title></rect>
+<rect class="contrib-day" x="622.21" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-05"><title>2026-09-05 · 12 次贡献</title></rect>
+<rect class="contrib-day" x="644.35" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-06"><title>2026-09-06 · 2 次贡献</title></rect>
+<rect class="contrib-day" x="644.35" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-07"><title>2026-09-07 · 4 次贡献</title></rect>
+<rect class="contrib-day" x="644.35" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-08"><title>2026-09-08 · 2 次贡献</title></rect>
+<rect class="contrib-day" x="644.35" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-09"><title>2026-09-09 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="644.35" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-10"><title>2026-09-10 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="644.35" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-11"><title>2026-09-11 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="644.35" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-12"><title>2026-09-12 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="666.50" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-13"><title>2026-09-13 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="666.50" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-14"><title>2026-09-14 · 9 次贡献</title></rect>
+<rect class="contrib-day" x="666.50" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#8dcc9d" data-date="2026-09-15"><title>2026-09-15 · 36 次贡献</title></rect>
+<rect class="contrib-day" x="666.50" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#8dcc9d" data-date="2026-09-16"><title>2026-09-16 · 36 次贡献</title></rect>
+<rect class="contrib-day" x="666.50" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#8dcc9d" data-date="2026-09-17"><title>2026-09-17 · 40 次贡献</title></rect>
+<rect class="contrib-day" x="666.50" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#8dcc9d" data-date="2026-09-18"><title>2026-09-18 · 46 次贡献</title></rect>
+<rect class="contrib-day" x="666.50" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-19"><title>2026-09-19 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="688.64" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#277e4b" data-date="2026-09-20"><title>2026-09-20 · 126 次贡献</title></rect>
+<rect class="contrib-day" x="688.64" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-21"><title>2026-09-21 · 24 次贡献</title></rect>
+<rect class="contrib-day" x="688.64" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-09-22"><title>2026-09-22 · 12 次贡献</title></rect>
+<rect class="contrib-day" x="688.64" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-23"><title>2026-09-23 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="688.64" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-24"><title>2026-09-24 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="688.64" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-25"><title>2026-09-25 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="688.64" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-26"><title>2026-09-26 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="710.78" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-27"><title>2026-09-27 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="710.78" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-28"><title>2026-09-28 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="710.78" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-29"><title>2026-09-29 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="710.78" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-09-30"><title>2026-09-30 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="710.78" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-01"><title>2026-10-01 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="710.78" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-02"><title>2026-10-02 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="710.78" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-03"><title>2026-10-03 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="732.92" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-04"><title>2026-10-04 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="732.92" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-05"><title>2026-10-05 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="732.92" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-06"><title>2026-10-06 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="732.92" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-07"><title>2026-10-07 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="732.92" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-08"><title>2026-10-08 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="732.92" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-09"><title>2026-10-09 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="732.92" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-10"><title>2026-10-10 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="755.07" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-11"><title>2026-10-11 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="755.07" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-12"><title>2026-10-12 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="755.07" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-13"><title>2026-10-13 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="755.07" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-14"><title>2026-10-14 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="755.07" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-15"><title>2026-10-15 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="755.07" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-16"><title>2026-10-16 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="755.07" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-17"><title>2026-10-17 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="777.21" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-18"><title>2026-10-18 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="777.21" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-19"><title>2026-10-19 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="777.21" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-20"><title>2026-10-20 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="777.21" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-21"><title>2026-10-21 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="777.21" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-22"><title>2026-10-22 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="777.21" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-23"><title>2026-10-23 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="777.21" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-24"><title>2026-10-24 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="799.35" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-25"><title>2026-10-25 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="799.35" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-26"><title>2026-10-26 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="799.35" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-27"><title>2026-10-27 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="799.35" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-28"><title>2026-10-28 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="799.35" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-29"><title>2026-10-29 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="799.35" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-30"><title>2026-10-30 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="799.35" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-10-31"><title>2026-10-31 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="821.50" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-01"><title>2026-11-01 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="821.50" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-02"><title>2026-11-02 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="821.50" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-03"><title>2026-11-03 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="821.50" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-04"><title>2026-11-04 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="821.50" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-05"><title>2026-11-05 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="821.50" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-06"><title>2026-11-06 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="821.50" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-07"><title>2026-11-07 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="843.64" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-08"><title>2026-11-08 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="843.64" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-09"><title>2026-11-09 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="843.64" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-10"><title>2026-11-10 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="843.64" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-11"><title>2026-11-11 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="843.64" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-12"><title>2026-11-12 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="843.64" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-13"><title>2026-11-13 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="843.64" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-14"><title>2026-11-14 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="865.78" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-15"><title>2026-11-15 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="865.78" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-16"><title>2026-11-16 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="865.78" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-17"><title>2026-11-17 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="865.78" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-18"><title>2026-11-18 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="865.78" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-19"><title>2026-11-19 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="865.78" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-20"><title>2026-11-20 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="865.78" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-21"><title>2026-11-21 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="887.92" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-22"><title>2026-11-22 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="887.92" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-23"><title>2026-11-23 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="887.92" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-11-24"><title>2026-11-24 · 4 次贡献</title></rect>
+<rect class="contrib-day" x="887.92" y="275.43" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-11-25"><title>2026-11-25 · 2 次贡献</title></rect>
+<rect class="contrib-day" x="887.92" y="297.57" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-11-26"><title>2026-11-26 · 1 次贡献</title></rect>
+<rect class="contrib-day" x="887.92" y="319.71" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-11-27"><title>2026-11-27 · 1 次贡献</title></rect>
+<rect class="contrib-day" x="887.92" y="341.86" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-11-28"><title>2026-11-28 · 1 次贡献</title></rect>
+<rect class="contrib-day" x="910.07" y="209.00" width="17.71" height="17.71" rx="2.83" fill="#e2e8e9" data-date="2026-11-29"><title>2026-11-29 · 0 次贡献</title></rect>
+<rect class="contrib-day" x="910.07" y="231.14" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-11-30"><title>2026-11-30 · 1 次贡献</title></rect>
+<rect class="contrib-day" x="910.07" y="253.29" width="17.71" height="17.71" rx="2.83" fill="#c4e5cb" data-date="2026-12-01"><title>2026-12-01 · 21 次贡献</title></rect>
+<circle cx="598" cy="382.57" r="2.5" fill="#4aa176"/>
+<text class="mono contrib-meta" x="608" y="386.57">自动同步</text>
+<text class="mono contrib-meta" x="809" y="386.57">少</text>
+<rect class="contrib-legend" x="830" y="376.57" width="11" height="11" rx="2" fill="#e2e8e9"/>
+<rect class="contrib-legend" x="845" y="376.57" width="11" height="11" rx="2" fill="#c4e5cb"/>
+<rect class="contrib-legend" x="860" y="376.57" width="11" height="11" rx="2" fill="#8dcc9d"/>
+<rect class="contrib-legend" x="875" y="376.57" width="11" height="11" rx="2" fill="#4eaa71"/>
+<rect class="contrib-legend" x="890" y="376.57" width="11" height="11" rx="2" fill="#277e4b"/>
+<text class="mono contrib-meta" x="919" y="386.57">多</text>
+  </g>
+</svg>
