@@ -1,7 +1,7 @@
 # 你好，我是 kk 👋
 
 <p align="center">
-  <img width="1000" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/banner.svg" alt="kk 的终端：AI 应用 · 多智能体 · RAG · 小游戏，每天 10:00 更新每日 AI 事件">
+  <img width="1000" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/banner.svg?v=2" alt="kk 的终端：AI 应用 · 多智能体 · RAG · 小游戏，每天 10:00 更新每日 AI 事件">
 </p>
 
 <p align="center"><sub>AI 应用 · 多智能体 · RAG · 小游戏</sub></p>
