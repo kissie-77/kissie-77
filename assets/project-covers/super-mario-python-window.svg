@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dc2626"/><stop offset="100%" stop-color="#450a0a"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="url(#bg)"/>
+  <rect x="24" y="24" width="752" height="452" rx="18" fill="#0d1117" fill-opacity="0.55"/>
+  <rect x="24" y="24" width="752" height="452" rx="18" fill="url(#glass)"/>
+  <circle cx="28" cy="26" r="7" fill="#ff5f57"/><circle cx="52" cy="26" r="7" fill="#febc2e"/><circle cx="76" cy="26" r="7" fill="#28c840"/>
+  <text x="100" y="33" font-family="monospace" font-size="16" fill="#8b949e">~/projects/super-mario-python</text>
+  <text x="48" y="130" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="44" font-weight="700" fill="#ffffff">超级马里奥</text>
+  <rect x="48" y="152" width="72" height="6" rx="3" fill="#f87171"/>
+  <text x="48" y="210" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" fill="#e6edf3" opacity="0.92">Pygame 版 Super Mario</text><text x="48" y="244" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" fill="#e6edf3" opacity="0.92">关卡 · 精灵 · 音效 · 语音控制</text>
+  <g font-family="monospace" font-size="18" fill="#c9d1d9">
+    <text x="48" y="430">● Python</text>
+    <text x="48" y="462" fill="#f87171">github.com/kissie-77/super-mario-python →</text>
+  </g>
+</svg>
