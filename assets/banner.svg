@@ -1,19 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1e1b4b"/><stop offset="55%" stop-color="#0d1117"/><stop offset="100%" stop-color="#022c22"/>
-    </linearGradient>
-  </defs>
-  <rect width="1000" height="320" rx="24" fill="url(#bg)"/>
-  <rect x="20" y="20" width="960" height="280" rx="16" fill="#0d1117" fill-opacity="0.72" stroke="#30363d"/>
-  <circle cx="52" cy="48" r="7" fill="#ff5f57"/><circle cx="76" cy="48" r="7" fill="#febc2e"/><circle cx="100" cy="48" r="7" fill="#28c840"/>
-  <text x="124" y="55" font-family="monospace" font-size="16" fill="#8b949e">kk@github: ~</text>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21">
-    <text x="48" y="108" fill="#7ee787">$ whoami</text>
-    <text x="48" y="142" fill="#e6edf3">kk — AI 应用 · 多智能体 · RAG · 小游戏</text>
-    <text x="48" y="182" fill="#7ee787">$ ls projects</text>
-    <text x="48" y="216" fill="#58a6ff">MultiAgent-Werewolf  ·  企业知识库问答  ·  Earth Online  ·  每日 AI 事件</text>
-    <text x="48" y="256" fill="#7ee787">$ cat daily-ai-news</text>
-    <text x="48" y="290" fill="#e6edf3">每天 10:00 更新 · 8 个公开仓库 · github.com/kissie-77</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img">
+  <style>
+    .window { fill: #f8fafb; stroke: #d8e0e7; stroke-width: 2; }
+    .bar { fill: #f1f4f6; }
+    .divider { stroke: #d8e0e7; stroke-width: 1; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "PingFang SC", "Microsoft YaHei", monospace; }
+    .title { fill: #526273; font-size: 18px; font-weight: 700; }
+    .meta { fill: #9aa7b3; font-size: 12px; letter-spacing: .8px; }
+    .body { fill: #566573; font-size: 17px; }
+    .prompt { fill: #3478c9; font-size: 17px; font-weight: 700; }
+    .ok { fill: #4aa176; font-weight: 700; }
+  </style>
+  <rect x="2" y="2" width="996" height="316" rx="20" class="window"/>
+  <path d="M22 2 h956 a20 20 0 0 1 20 20 v28 H2 v-28 a20 20 0 0 1 20 -20z" class="bar"/>
+  <circle cx="34" cy="30" r="7" fill="#cbd5dd"/><circle cx="58" cy="30" r="7" fill="#cbd5dd"/><circle cx="82" cy="30" r="7" fill="#cbd5dd"/>
+  <text x="430" y="36" text-anchor="middle" class="mono title">kk — zsh</text>
+  <text x="966" y="36" text-anchor="end" class="mono meta">GITHUB.COM/KISSIE-77</text>
+  <line x1="2" y1="58" x2="998" y2="58" class="divider"/>
+  <g class="mono">
+    <text x="40" y="106" class="prompt">$ whoami</text>
+    <text x="40" y="140" class="body">kk — AI 应用 · 多智能体 · RAG · 小游戏</text>
+    <text x="40" y="182" class="prompt">$ ls ~/projects</text>
+    <text x="40" y="216" class="body">MultiAgent-Werewolf · 企业知识库问答 · Earth Online · 每日 AI 事件</text>
+    <text x="40" y="258" class="prompt">$ cat daily-ai-news</text>
+    <text x="40" y="292" class="body"><tspan class="ok">✓</tspan> 每天 10:00 更新 · 8 个公开仓库</text>
   </g>
 </svg>

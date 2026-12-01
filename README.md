@@ -11,13 +11,13 @@
 ## ⭐ 精选项目
 
 <p>
-  <a href="https://github.com/kissie-77/MultiAgent-Werewolf"><img width="49%" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/project-covers/multiagent-werewolf-window.svg" alt="AI 狼人杀：多智能体 + 大模型异步集成"></a>
-  <a href="https://github.com/kissie-77/Enterprise-Knowledge-Base-Q-A-Agent"><img width="49%" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/project-covers/enterprise-knowledge-base-window.svg" alt="企业知识库问答：基于 RAG 的智能问答系统，线上地址 agent.wenhuichen.cn"></a>
+  <a href="https://github.com/kissie-77/MultiAgent-Werewolf"><img width="49%" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/project-covers/multiagent-werewolf-window.png" alt="AI 狼人杀：多智能体 + 大模型异步集成"></a>
+  <a href="https://github.com/kissie-77/Enterprise-Knowledge-Base-Q-A-Agent"><img width="49%" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/project-covers/enterprise-knowledge-base-window.png" alt="企业知识库问答：基于 RAG 的智能问答系统，线上地址 agent.wenhuichen.cn"></a>
 </p>
 
 <p>
-  <a href="https://github.com/kissie-77/earth-online"><img width="49%" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/project-covers/earth-online-window.svg" alt="Earth Online：地图旅行系统，地点 × 记忆 × 音乐 × 成就"></a>
-  <a href="https://github.com/kissie-77/daily-ai-news"><img width="49%" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/project-covers/daily-ai-news-window.svg" alt="每日 AI 事件：每天 10:00 更新精选 AI 新闻"></a>
+  <a href="https://github.com/kissie-77/earth-online"><img width="49%" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/project-covers/earth-online-window.png" alt="Earth Online：地图旅行系统，地点 × 记忆 × 音乐 × 成就"></a>
+  <a href="https://github.com/kissie-77/daily-ai-news"><img width="49%" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/project-covers/daily-ai-news-window.png" alt="每日 AI 事件：每天 10:00 更新精选 AI 新闻"></a>
 </p>
 
 <details>
