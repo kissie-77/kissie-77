@@ -6,7 +6,15 @@
 </p>
 <!-- CONTRIBUTIONS:END -->
 
-<p align="center"><sub>AI 应用 · 多智能体 · RAG · 小游戏</sub></p>
+<p align="center"><strong>LLM Agent 应用的独立开发者</strong></p>
+<p align="center">专注多 Agent 编排、RAG 与 Agent Harness，做过企业级知识库交付，关注评测、可靠性与可观测性。</p>
+
+<p align="center">
+  <strong><a href="https://wenhuichen.cn">个人站</a></strong> ·
+  <strong><a href="https://blog.wenhuichen.cn">博客</a></strong> ·
+  <strong><a href="https://github.com/kissie-77/daily-ai-news">每日 AI 事件</a></strong> ·
+  <strong><a href="https://github.com/kissie-77?tab=repositories">全部项目</a></strong>
+</p>
 
 ---
 
@@ -58,12 +66,11 @@
 
 ## 关于我
 
-- AI 应用 · 多智能体 · RAG
-- 智能体协作与工具调用
-- RAG 知识库与评测面板
-- 多仓库 Agent 交付，RepoMesh 共创者
-- Pygame 小游戏
-- 每日 AI 事件自动化
+- 湖南大学计算机科学与技术（人工智能）本科在读
+- 企业级知识库产品全栈开发实习：检索链路、固定问答库、中台解耦与开源发布
+- GOAI 世界人工智能开源大赛 Agent Infra 赛道亚军（RepoMesh）
+- AI 全栈项目挑战赛卓越项目奖第一名（AI 狼人杀）
+- 关注多 Agent 编排、RAG、Agent Harness、评测与可靠性
 
 `想法` 从自己的需求出发 · `构建` 先跑起来 · `评测` 用数据和反馈检验 · `迭代` 持续改进
 
