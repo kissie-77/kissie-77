@@ -21,7 +21,7 @@
 ### Featured Work
 
 - **[RepoMesh](https://github.com/LBP97541135/GOAI-infra-repomesh)** — 多仓多 Agent 交付控制面：把一句需求拆成跨仓库任务，Agent 改代码、跑测试、开 PR，人在关键门槛把关，全程留痕可回放。GOAI 世界人工智能开源大赛 Agent Infra 赛道亚军。★3
-- **[MultiAgent-Werewolf](https://github.com/kissie-77/MultiAgent-Werewolf)** — 基于 AgentScope 的多 Agent 狼人杀博弈系统：20+ 角色、多层记忆、信念矩阵与多模型评测。AI 全栈项目挑战赛卓越项目奖第一名。★7
+- **[MultiAgent-Werewolf](https://github.com/kissie-77/MultiAgent-Werewolf)** — 基于 AgentScope 的多 Agent 狼人杀博弈系统：20+ 角色、多层记忆、信念矩阵与多模型评测。字节 AI 全栈挑战赛卓越项目奖第一名。★7
 - **[Enterprise-Knowledge-Base-Q-A-Agent](https://github.com/kissie-77/Enterprise-Knowledge-Base-Q-A-Agent)** — 企业知识库问答 Agent：查询改写、多路召回与重排、引用溯源、自我反思的 RAG 全链路。★1
 - **[Earth Online](https://github.com/kissie-77/earth-online)** — 把旅行变成可收藏图鉴的社区，Next.js 全栈，已上线 [wenhuichen.cn](https://wenhuichen.cn)。
 - **[daily-ai-news](https://github.com/kissie-77/daily-ai-news)** — 每天 10:00 更新的 AI 事件记录，模型、产品、融资、政策与研究，中文摘要加原文链接。
