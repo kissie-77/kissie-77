@@ -2,7 +2,7 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img width="1000" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/portfolio-launch.svg?v=3980d4836ec7" alt="kk 的终端与 GitHub 贡献记录：2026-09-25 至 2026-12-25，共 472 次贡献">
+  <img width="1000" src="https://raw.githubusercontent.com/kissie-77/kissie-77/main/assets/portfolio-launch.svg?v=a13c4e5e8f39" alt="kk 的终端与 GitHub 贡献记录：2026-09-26 至 2026-12-26，共 484 次贡献">
 </p>
 <!-- CONTRIBUTIONS:END -->
 
